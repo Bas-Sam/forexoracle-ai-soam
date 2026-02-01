@@ -1,0 +1,5 @@
+{
+  "name": "ForexOracle AI",
+  "description": "An AI-powered Forex sentiment analysis tool predicting currency movements against the Swiss Franc (CHF) using real-time news and reasoning.",
+  "requestFramePermissions": []
+}
